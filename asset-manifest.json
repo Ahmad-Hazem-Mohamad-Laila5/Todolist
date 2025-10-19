@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/Todolist/static/css/main.acad5e23.css",
+    "main.js": "/Todolist/static/js/main.44d784ac.js",
+    "static/js/453.eaf46b5d.chunk.js": "/Todolist/static/js/453.eaf46b5d.chunk.js",
+    "static/media/Alexandria-Bold.ttf": "/Todolist/static/media/Alexandria-Bold.d043f155a17f0bd1dd25.ttf",
+    "static/media/Alexandria-Black.ttf": "/Todolist/static/media/Alexandria-Black.b050c3754acb1a57e5e2.ttf",
+    "static/media/Alexandria-Light.ttf": "/Todolist/static/media/Alexandria-Light.0b0275d53b2c61d4cc42.ttf",
+    "static/media/Alexandria-Regular.ttf": "/Todolist/static/media/Alexandria-Regular.75f2434a3ca4a420cd50.ttf",
+    "index.html": "/Todolist/index.html",
+    "main.acad5e23.css.map": "/Todolist/static/css/main.acad5e23.css.map",
+    "main.44d784ac.js.map": "/Todolist/static/js/main.44d784ac.js.map",
+    "453.eaf46b5d.chunk.js.map": "/Todolist/static/js/453.eaf46b5d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.acad5e23.css",
+    "static/js/main.44d784ac.js"
+  ]
+}
